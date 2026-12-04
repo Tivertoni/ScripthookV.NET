@@ -326,12 +326,12 @@ namespace GTA.UI
 
             if (TextureCoordinates != RectangleF.Empty)
             {
-                float u1 = TextureCoordinates.Top;
-                float v1 = TextureCoordinates.Left;
-                float u2 = TextureCoordinates.Right;
-                float v2 = TextureCoordinates.Bottom;
+                float ux = TextureCoordinates.Top;
+                float uy = TextureCoordinates.Left;
+                float vx = TextureCoordinates.Right;
+                float vy = TextureCoordinates.Bottom;
 
-                Function.Call(Hash.DRAW_SPRITE_ARX_WITH_UV, _pinnedDict, _pinnedName, positionX, positionY, scaleX, scaleY, v1, u1, u2, v2, Rotation, Color.R, Color.G, Color.B, Color.A);
+                Function.Call(Hash.DRAW_SPRITE_ARX_WITH_UV, _pinnedDict, _pinnedName, positionX, positionY, scaleX, scaleY, ux, uy, vx, vy, Rotation, Color.R, Color.G, Color.B, Color.A);
 
                 return;
             }
